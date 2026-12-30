@@ -1,0 +1,17 @@
+{
+  "name": "Reflektionskarte",
+  "short_name": "Reflektion",
+  "description": "Abendliche Reflexion auf einer kleinen Insel.",
+  "lang": "de",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d2940",
+  "theme_color": "#0d2940",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
